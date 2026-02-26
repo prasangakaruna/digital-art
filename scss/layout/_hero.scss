@@ -1,0 +1,64 @@
+@use "../abstracts/variables" as *;
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding-top: 1rem;
+    padding-bottom: 1.2rem; 
+    display: grid;
+    gap: 1.5rem;
+    min-height: 800px;
+
+    &_main {
+        @include container;
+        grid-template-columns: 1fr  1.05fr;
+        display: grid;
+     
+        &_content {
+            position: relative;
+            z-index: 1;
+            max-width: 45rem; 
+            padding-top: 5rem;
+            h2 {
+                font-size: 2.5rem;
+                font-weight: 800;
+                font-family: $font-heading;
+                margin-bottom: 1rem; 
+
+                
+            }
+            p {
+                font-size: 1.1rem; 
+                color: $text-white;
+                line-height: 1.6;
+                margin-bottom: 2rem;
+ 
+            }
+            button {
+                padding: 0.75rem 1.5rem;
+                border: 4px solid $boder-color;
+            }
+        }
+        &_visual { 
+            top: 0;
+            right: 0;   
+            img {
+                z-index: 4;
+                position: absolute;
+            }
+        }
+    } 
+    .cloud-right {
+        right: 0px; 
+        position: absolute;
+        z-index: 1;
+        bottom: -5px;
+    }
+    .cloud-left {
+        left: 0px; 
+        position: absolute;
+        z-index: 1;
+        bottom: -5px;
+    }
+   
+}

@@ -1,0 +1,12 @@
+@use "../abstracts/variables" as *;
+
+body {
+  font-family: $font-body;
+  color: $text-dark;
+  background: $bg-white;
+}
+
+a {
+  color: $brand-blue;
+  text-decoration: none;
+}

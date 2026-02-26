@@ -1,0 +1,62 @@
+@use "../abstracts/variables" as *;
+
+.newsletter {
+    @include container;
+    background: $brand-blue;
+    border-radius: $radius-xl;
+    position: relative;   
+    .newsletter_grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+    img {
+        position: absolute;
+        top: -60px;
+    }
+    p,h3 {
+        color: $text-white;
+    }
+    .newsletter_content {
+        padding-left: 12rem;
+        h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            font-family: $font-heading;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+       
+    }
+    .newsletter_forms {
+         input {
+             font-size: 1rem;
+             font-family: $font-body;
+            height: 45px;
+            border: none;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 2px 1rem; 
+                border-radius: $radius-xl;
+                width: 70%;
+        }
+    }
+    .form_wrap{
+        position: relative;
+
+        .newsletter_btn { 
+            background: $bg-dark;
+            color: $text-white;
+            font-weight: 500;
+            padding: 0.9rem 1.5rem;
+            margin-left: 1rem;
+            border-radius: $radius-xl;;
+            position: absolute;
+            right: 8rem;
+        
+          }
+    }
+}

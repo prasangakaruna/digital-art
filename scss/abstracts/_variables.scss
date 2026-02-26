@@ -1,0 +1,81 @@
+// all variables, mixins, functions
+
+// 1 - veriables
+// 2 - fonts
+// 3 - mixins
+// 4 - functions
+// 5 - borders 
+// 6 - padding and margin
+
+$bg-dark: #000;
+$bg-footer: #000;
+$bg-white: #fff;
+$text-dark: #000;
+$text-white: #fff;
+$text-muted: #666;
+$brand-blue: #009FD5;
+$brand-blue-deep:#0085b1;
+$brand-orange: #ff6600;
+$brand-pink: #ff66cc;
+$faq-bg: #F8F6F3;
+$boder-color: #ccc;
+$default-gap: 1.5rem;
+
+$radius-xl: 2rem;
+$border-button-width: 2px;
+$border-button-width-color: $boder-color;
+
+
+$layout-max-width: 1400px;
+
+
+//2 - fonts
+
+$font-heading: 'Baloo 2', cursive;
+$font-body: 'Inter', sans-serif;
+
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+$breakpoints: (
+  sm: $breakpoint-sm,
+  md: $breakpoint-md,
+  lg: $breakpoint-lg,
+  xl: $breakpoint-xl
+);
+
+// 5 - mixins
+
+
+@mixin reset-padding-margin ($value: 0) {
+    padding: $value;
+    margin: $value;
+}   
+
+ @mixin reset-top-bottom-padding ($value-1:0 , $value-2:0 ) {
+    padding-top: $value-1;
+    padding-bottom: $value-2;
+}   
+ 
+ @mixin reset-top-bottom-margin ($value-1:0 , $value-2:0 ) {
+    margin-top: $value-1;
+    margin-bottom: $value-2;
+}  
+
+@mixin container {
+    max-width: $layout-max-width;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@mixin section-inline-padding ($gutter: 1rem) {
+    padding-left: max( $gutter, calc( (100vw - $layout-max-width) / 2 ) );
+    padding-right: max( $gutter, calc( (100vw - $layout-max-width) / 2 ) );
+}
+
+ 
+
+// 5 - borders
+

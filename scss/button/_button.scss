@@ -1,0 +1,41 @@
+@use "../abstracts/variables" as *;
+
+.btn {
+    border: $border-button-width solid $border-button-width-color;
+    border-radius: $radius-xl;
+    align-items: center;
+    font-size: medium;
+    font-weight: 800;
+    font-family: $font-body;
+    text-transform: uppercase;
+    letter-spacing: 0.02rem;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-1px);
+        filter: brightness(1.03);
+    }
+
+    &_primary {
+        background-color: $brand-blue;
+        color: $bg-white;
+        
+    }
+    &_orange {
+        background-color: $brand-orange;
+        color: $text-dark;
+        border: none;
+        
+    }
+    &_pink {
+        background-color: $brand-pink;
+        color: $bg-dark; 
+        border: none; 
+    }
+    &_blue {
+        background-color: $brand-blue;
+        color: $bg-white; 
+        border: none;
+    
+    }
+}

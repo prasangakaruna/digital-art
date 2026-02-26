@@ -1,0 +1,115 @@
+@use "../abstracts/variables" as *;
+
+.faq { 
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    @include section-inline-padding(1rem);  
+    position: relative;
+    background: $faq-bg;
+    margin-top: 10rem;
+    .divider {
+        &::before {
+        content: "";
+         background-image: url('../images/curved-block-top.svg');
+        background-repeat: no-repeat; 
+        background-size: contain;
+        position: absolute;
+        top: -60px;
+        left: 0;
+        width: 100%;
+        height: 100%;  
+        z-index: 1;
+    }
+    }
+    .logo {
+        position: absolute;
+        top:-230px!important;
+        right: 10% !important;
+        transform: translateX(-50%);
+        z-index: 9999;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 3rem; 
+        position: relative;
+        padding: 0rem;
+      
+        .rounder {
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            z-index: 0;
+        }
+        .column {
+            .item {
+                background-color: $bg-white;
+                padding: 1.5rem;
+                border-radius: $radius-xl;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease, box-shadow 0.3s ease; 
+                margin-top: $default-gap;
+                margin-bottom: $default-gap;
+                position: relative;
+
+                .plus {
+                    position: absolute;
+                    top: 1rem;
+                    right: 1rem;
+                    color: $brand-orange;
+                    background: transparent;
+                    border: none;
+                    font-size: 1.5rem;
+                    cursor: pointer;
+                }
+                p {
+                    display: none
+                }
+               
+            }
+             img {
+                    position: absolute;
+                    top: 50px;
+                    right: -10rem;
+                }
+        }   
+        .column-1 {
+            background-image: url('../images/curved-top-left.svg')
+        } 
+    }
+
+    .panel {
+        @include container;
+        display: flex;
+        margin-top: 5rem;
+        h2 {
+            font-size: 1.95rem;
+            font-weight: 700;
+            padding-left: 2rem;
+            max-width: 650px;
+            font-family: $font-heading;
+            margin-bottom: 1rem;
+        }
+        
+
+    } 
+    &_logo {
+            bottom: 110px;
+            position: relative;
+            left: 1400px;
+            z-index: 9999;
+    }   
+
+} 
+    .know-more {
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        background: $faq-bg;
+        p {
+            font-size: large;
+            font-weight: 800;
+        }
+    }
+   
